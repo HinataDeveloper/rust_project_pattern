@@ -6,7 +6,7 @@
 // Goal: ...
 // Dependency: ...
 
-// Kernel Version: 7.3.4-300.fc45.x86_64 
+// Kernel Version: 7.3.7-300.fc45.x86_64
 
 // rustc 1.102.0-nightly (6c709eb42 2026-11-25)
 // binary: rustc
